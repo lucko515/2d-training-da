@@ -1,0 +1,31 @@
+feedback_id,customer_name,flight_number,route,feedback_text,date,flight_class,loyalty_tier,delay_minutes,rating
+1,John Smith,DL1234,ATL-LAX,"The flight was delayed but the crew handled it well. They kept us informed and provided snacks.",2024-11-15,Economy,Silver,45,4
+2,Maria Garcia,DL5678,JFK-MIA,"Absolutely terrible experience. Lost my luggage and nobody seemed to care. Never flying with you again!",2024-11-14,Economy,None,0,1
+3,Robert Chen,DL9012,SEA-DEN,"Great service, will definitely fly again! The upgrade to first class was a wonderful surprise.",2024-11-13,First,Gold,0,5
+4,Sarah Johnson,DL3456,ORD-BOS,"Flight was on time. Nothing special but nothing bad either. Average experience overall.",2024-11-12,Economy,Bronze,0,3
+5,Michael Brown,DL7890,LAX-SFO,"The WiFi didn't work the entire flight and the entertainment system kept crashing. Very frustrating.",2024-11-11,Business,Silver,15,2
+6,Emily Davis,DL2345,MIA-ATL,"Crew was incredibly helpful with my toddler. Made traveling with kids so much easier!",2024-11-10,Economy,Gold,0,5
+7,David Wilson,DL6789,DEN-PHX,"Seat was broken and couldn't recline. Asked for help but was told nothing could be done.",2024-11-09,Economy,None,0,2
+8,Jennifer Lee,DL0123,BOS-ORD,"Smooth flight, comfortable seats, good food. Business class is worth the upgrade.",2024-11-08,Business,Platinum,10,4
+9,James Taylor,DL4567,SFO-SEA,"Third delay this month on the same route. Starting to look at other airlines seriously.",2024-11-07,Economy,Gold,120,1
+10,Amanda Martinez,DL8901,PHX-LAX,"Quick flight, friendly crew. The new snack options are much better than before.",2024-11-06,Economy,Silver,0,4
+11,Christopher Anderson,DL2346,ATL-JFK,"My connecting flight was missed due to late arrival. Spent 6 hours in the airport. Compensation was minimal.",2024-11-05,Economy,Bronze,90,1
+12,Jessica Thomas,DL5679,MIA-DEN,"First time flying first class. Worth every penny! The meal was restaurant quality.",2024-11-04,First,Platinum,0,5
+13,Daniel Jackson,DL9013,ORD-LAX,"The plane was old and felt unsafe. Heard strange noises throughout the flight.",2024-11-03,Economy,None,25,2
+14,Ashley White,DL3457,SEA-ATL,"Long flight but very comfortable. Appreciated the extra legroom in comfort plus.",2024-11-02,Comfort Plus,Silver,0,4
+15,Matthew Harris,DL7891,JFK-SFO,"Booked window seat, was moved to middle without notice. Very disappointed.",2024-11-01,Economy,Gold,0,2
+16,Nicole Clark,DL2348,LAX-MIA,"Amazing crew! They celebrated my daughter's birthday with a special announcement and cake.",2024-10-31,Economy,Silver,0,5
+17,Ryan Lewis,DL5680,DEN-BOS,"Mediocre at best. Food was cold, coffee was weak. Expected more from business class.",2024-10-30,Business,Gold,30,3
+18,Stephanie Robinson,DL9014,PHX-ORD,"Overhead bins were full, had to check my carry-on. Arrived damaged. Very upset.",2024-10-29,Economy,None,0,1
+19,Kevin Walker,DL3458,ATL-SEA,"Excellent experience from check-in to landing. This is why I always choose Delta.",2024-10-28,Business,Platinum,0,5
+20,Michelle Hall,DL7892,SFO-JFK,"Flight was fine but the boarding process was chaotic. Zone system needs improvement.",2024-10-27,Economy,Bronze,0,3
+21,Brian Young,DL2349,MIA-LAX,"Six hour flight with no working entertainment. No compensation offered. Unacceptable.",2024-10-26,Economy,Silver,0,1
+22,Laura Allen,DL5681,BOS-PHX,"Crew went above and beyond to help with my medical emergency. Forever grateful.",2024-10-25,Economy,Gold,0,5
+23,Steven King,DL9015,ORD-MIA,"The app didn't work for mobile boarding pass. Spent 30 minutes at kiosk.",2024-10-24,Economy,None,0,2
+24,Karen Wright,DL3459,DEN-JFK,"Comfortable seats, great movie selection, tasty snacks. Perfect flight!",2024-10-23,Comfort Plus,Silver,0,5
+25,Jason Scott,DL7893,SEA-ORD,"Delayed 3 hours with no explanation. Just kept saying soon. Poor communication.",2024-10-22,Economy,Bronze,180,1
+26,Rebecca Green,DL2350,LAX-ATL,"Nice flight overall. Wish there were more healthy food options though.",2024-10-21,Economy,Silver,0,4
+27,Mark Adams,DL5682,JFK-DEN,"Pilot was great, smooth landing in turbulent weather. Felt safe the whole time.",2024-10-20,Economy,Gold,15,4
+28,Lisa Nelson,DL9016,PHX-SEA,"My seat neighbor was extremely rude and crew did nothing about it.",2024-10-19,Economy,None,0,2
+29,Paul Hill,DL3460,MIA-BOS,"Best transatlantic crew I've experienced. Professional yet personable.",2024-10-18,Business,Platinum,0,5
+30,Sandra Campbell,DL7894,ATL-SFO,"The new boarding zones are confusing. Please go back to the old system.",2024-10-17,Economy,Silver,0,3

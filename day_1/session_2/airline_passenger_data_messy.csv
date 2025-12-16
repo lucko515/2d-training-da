@@ -1,0 +1,31 @@
+passenger_id,age,gender,flight_date,departure_time,arrival_time,origin,destination,flight_class,ticket_price,delay_minutes,satisfaction_score,wifi_rating,seat_comfort,food_quality,entertainment,onboard_service,checkin_service,baggage_handling,loyalty_status,previous_flights
+P001,35,Male,2024-01-15,08:30,11:45,ATL,LAX,Economy,342.50,0,4,3,4,3,4,5,4,4,Gold,24
+P002,NA,Female,2024-01-15,14:20,17:35,JFK,MIA,Business,856.00,45,2,2,3,NA,2,3,2,3,Silver,12
+P003,28,,2024-01-16,06:15,08:30,SEA,DEN,Economy,198.75,0,5,5,5,4,5,5,5,5,Platinum,67
+P004,52,Male,2024-01-16,19:45,23:00,ORD,BOS,First,1250.00,120,1,1,2,1,NA,2,1,1,Gold,45
+P005,41,Female,2024-01-17,12:00,15:15,LAX,SFO,Economy,89.99,15,3,NA,3,NA,3,4,3,3,None,2
+P006,,Male,2024-01-17,09:30,12:45,MIA,ATL,Comfort Plus,425.00,0,4,4,4,4,4,4,4,4,Silver,18
+P007,67,Female,2024-01-18,16:40,19:55,DEN,PHX,Economy,156.25,30,3,3,3,3,3,3,NA,3,Bronze,8
+P008,23,male,2024-01-18,07:00,10:15,BOS,ORD,Economy,245.00,0,5,4,4,4,5,5,4,4,None,1
+P009,38,Female,2024-01-19,21:30,00:45,SFO,SEA,Business,678.50,60,2,2,3,2,2,3,2,2,Gold,31
+P010,NA,male,2024-01-19,11:15,14:30,PHX,LAX,Economy,112.00,0,4,4,4,NA,4,4,4,4,Silver,15
+P011,45,Female,2024-01-20,08:00,14:30,ATL,JFK,Economy,312.75,-999,3,3,3,3,3,3,3,3,Bronze,5
+P012,29,MALE,2024-01-20,15:45,19:00,MIA,DEN,First,1450.00,0,5,5,5,5,5,5,5,5,Platinum,89
+P013,33,Female,2024-01-21,10:30,13:45,ORD,LAX,Economy,289.50,90,1,1,2,1,1,2,1,1,None,0
+P014,NA,Female,2024-01-21,13:00,16:15,SEA,ATL,Business,923.00,0,4,4,4,4,4,4,4,NA,Gold,28
+P015,56,M,2024-01-22,17:20,20:35,JFK,SFO,Comfort Plus,567.00,25,3,3,4,3,NA,4,3,3,Silver,22
+P016,31,Female,2024-01-22,06:45,10:00,LAX,MIA,Economy,378.25,0,5,4,5,4,5,5,5,5,Gold,35
+P017,44,Female,2024-01-23,20:15,23:30,DEN,BOS,Economy,267.00,0,4,4,4,4,4,4,4,4,Bronze,11
+P018,27,Male,2024-01-23,09:00,12:15,PHX,ORD,Business,756.50,180,1,NA,2,NA,1,2,1,1,None,3
+P019,NA,F,2024-01-24,14:30,17:45,BOS,PHX,Economy,298.75,0,4,3,4,3,4,4,4,4,Silver,19
+P020,62,Male,2024-01-24,11:00,14:15,SFO,DEN,First,1100.00,10,4,4,4,4,4,5,4,4,Platinum,156
+P021,39,Female,2024-01-25,07:30,10:45,ATL,SEA,Economy,356.00,,3,3,3,3,3,3,3,3,Gold,27
+P022,48,Male,2024-01-25,16:00,19:15,MIA,ORD,Comfort Plus,489.50,0,4,4,4,4,4,4,4,4,Silver,16
+P023,25,female,2024-01-26,12:45,16:00,JFK,LAX,Economy,324.00,0,5,5,5,4,5,5,5,5,None,4
+P024,NA,Male,2024-01-26,19:30,22:45,DEN,MIA,Business,834.25,35,3,3,3,3,3,3,3,3,Bronze,9
+P025,54,Female,2024-01-27,08:15,11:30,SEA,JFK,Economy,412.00,0,4,4,4,4,4,4,4,4,Gold,42
+P026,36,Male,2024-01-27,15:00,18:15,ORD,PHX,Economy,234.50,55,2,2,3,2,2,3,2,2,Silver,13
+P027,42,,2024-01-28,10:45,14:00,LAX,ATL,First,1325.00,0,5,5,5,5,5,5,5,5,Platinum,78
+P028,30,Female,2024-01-28,18:30,21:45,BOS,SFO,Economy,356.75,0,4,4,4,4,4,4,4,4,None,6
+P029,NA,Male,2024-01-29,07:00,10:15,PHX,DEN,Comfort Plus,298.00,20,3,3,4,3,3,4,3,3,Bronze,7
+P030,58,Female,2024-01-29,13:15,16:30,SFO,ORD,Business,789.50,0,4,4,4,4,4,4,NA,4,Gold,38
