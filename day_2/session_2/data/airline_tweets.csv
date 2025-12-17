@@ -1,0 +1,102 @@
+tweet_id,airline,sentiment,text,tweet_created
+1,United,negative,@United worst flight ever. Delayed 3 hours and lost my luggage. Never again!,2024-01-15 08:30:00
+2,United,positive,@United Amazing crew on my ATL-LAX flight! Thank you for the great service 🙌,2024-01-15 09:15:00
+3,United,negative,@United been on hold for 2 hours. This is unacceptable customer service,2024-01-15 09:45:00
+4,United,neutral,@United What's the baggage allowance for international flights?,2024-01-15 10:00:00
+5,United,positive,@United your new A321 seats are so comfortable! Best domestic flight experience,2024-01-15 10:30:00
+6,United,negative,@United cancelled my flight with no explanation. Stranded at JFK,2024-01-15 11:00:00
+7,United,negative,@United the wifi on this flight is terrible. Paid $20 for nothing,2024-01-15 11:30:00
+8,United,positive,@United Thank you for upgrading me to first class! Made my birthday special ✈️,2024-01-15 12:00:00
+9,United,neutral,@United do you have vegetarian meal options on transatlantic flights?,2024-01-15 12:30:00
+10,United,negative,@United flight attendant was incredibly rude. Very disappointed,2024-01-15 13:00:00
+11,United,positive,@United your SkyMiles program is the best! Just booked free tickets to Hawaii,2024-01-15 13:30:00
+12,United,negative,@United delayed again!! This is the 5th time this month,2024-01-15 14:00:00
+13,United,negative,@United your app crashed and I lost my boarding pass. Chaos at the gate,2024-01-15 14:30:00
+14,United,positive,@United love the new Sky Club in Atlanta! Great food and drinks,2024-01-15 15:00:00
+15,United,neutral,@United where can I check my flight status?,2024-01-15 15:30:00
+16,United,negative,@United charged me twice for the same ticket. Still waiting for refund,2024-01-15 16:00:00
+17,United,positive,@United pilot gave us a beautiful tour of the Grand Canyon from the air!,2024-01-15 16:30:00
+18,United,negative,@United seat was broken and couldn't recline. No compensation offered,2024-01-15 17:00:00
+19,United,neutral,@United what time does check-in open for international flights?,2024-01-15 17:30:00
+20,United,negative,@United lost my bag AGAIN. This is ridiculous,2024-01-15 18:00:00
+21,United,positive,@United your customer service rep Sarah was amazing! Problem solved in 5 min,2024-01-15 18:30:00
+22,United,negative,@United the food was cold and stale. Very disappointing for business class,2024-01-15 19:00:00
+23,United,neutral,@United can I change my seat after booking?,2024-01-15 19:30:00
+24,United,negative,@United overbooked flight and bumped me. Ruined my vacation,2024-01-15 20:00:00
+25,United,positive,@United smooth flight and early arrival! Thank you crew!,2024-01-15 20:30:00
+26,United,negative,@United 6 hour delay and no hotel voucher. Sleeping in airport,2024-01-15 21:00:00
+27,United,negative,@United your baggage handlers damaged my luggage. Zipper completely broken,2024-01-15 21:30:00
+28,United,positive,@United best airline for families! Kids loved the snacks and entertainment,2024-01-15 22:00:00
+29,United,neutral,@United how do I add TSA PreCheck to my reservation?,2024-01-15 22:30:00
+30,United,negative,@United website down AGAIN when trying to check in. So frustrating,2024-01-15 23:00:00
+31,United,positive,@United thank you for the quick rebooking when weather cancelled my flight,2024-01-16 07:00:00
+32,United,negative,@United no legroom in economy. Felt like sardines for 5 hours,2024-01-16 07:30:00
+33,United,negative,@United missed connection because of YOUR delay. No help at all,2024-01-16 08:00:00
+34,United,positive,@United the new boarding process is so much faster! Great improvement,2024-01-16 08:30:00
+35,United,neutral,@United what's included in Comfort+ seating?,2024-01-16 09:00:00
+36,United,negative,@United flight attendant spilled coffee on me. Just an "oops sorry",2024-01-16 09:30:00
+37,United,positive,@United love that you now offer free messaging! So convenient,2024-01-16 10:00:00
+38,United,negative,@United TERRIBLE experience. Will never fly United again,2024-01-16 10:30:00
+39,United,neutral,@United do you allow emotional support animals?,2024-01-16 11:00:00
+40,United,negative,@United your customer service number just hangs up after 30 min hold,2024-01-16 11:30:00
+41,United,positive,@United your pilots deserve a raise. Smoothest landing ever in bad weather,2024-01-16 12:00:00
+42,United,negative,@United paid for seat selection but got random seat anyway. Want refund,2024-01-16 12:30:00
+43,United,negative,@United entertainment system broken entire 10 hour flight. Worst experience,2024-01-16 13:00:00
+44,United,positive,@United Diamond Medallion status is worth it! Thank you for the perks,2024-01-16 13:30:00
+45,United,neutral,@United can I bring my guitar as carry-on?,2024-01-16 14:00:00
+46,United,negative,@United gate changed 4 times. Had to run across terminal,2024-01-16 14:30:00
+47,United,positive,@United crew went above and beyond to help elderly passenger. So kind!,2024-01-16 15:00:00
+48,United,negative,@United hour delay because "crew still on their way". Poor planning,2024-01-16 15:30:00
+49,United,neutral,@United what's your policy on flight changes?,2024-01-16 16:00:00
+50,United,negative,@United AC broken on flight. Everyone was sweating. Miserable,2024-01-16 16:30:00
+51,United,positive,@United thank you for the birthday surprise! Best airline ever! 🎂,2024-01-16 17:00:00
+52,United,negative,@United your prices are insane for basic economy. Highway robbery,2024-01-16 17:30:00
+53,United,negative,@United bumped from oversold flight. Very unprofessional handling,2024-01-16 18:00:00
+54,United,positive,@United SkyMiles redemption was super easy! Thanks for the vacation!,2024-01-16 18:30:00
+55,United,neutral,@United how early should I arrive for international flights?,2024-01-16 19:00:00
+56,United,negative,@United wheelchair assistance never showed up. Unacceptable!,2024-01-16 19:30:00
+57,United,positive,@United love the partnership with Starbucks on flights! Great coffee,2024-01-16 20:00:00
+58,United,negative,@United refund taking 3 months. Still waiting for my money,2024-01-16 20:30:00
+59,United,neutral,@United can I upgrade to first class at the gate?,2024-01-16 21:00:00
+60,United,negative,@United why do you ALWAYS lose luggage? 3rd time this year,2024-01-16 21:30:00
+61,United,positive,@United your crews are the best trained in the industry. Always feel safe!,2024-01-17 07:00:00
+62,United,negative,@United app showed on time but flight was cancelled. No notification,2024-01-17 07:30:00
+63,United,negative,@United cramped seating getting worse every year. Uncomfortable,2024-01-17 08:00:00
+64,United,positive,@United thank you for accommodating my dietary restrictions! Great meal,2024-01-17 08:30:00
+65,United,neutral,@United do you offer unaccompanied minor service?,2024-01-17 09:00:00
+66,United,negative,@United premium economy not worth the extra $. Same tiny seat,2024-01-17 09:30:00
+67,United,positive,@United best loyalty program! Just hit Platinum status!,2024-01-17 10:00:00
+68,United,negative,@United mechanical delay then crew timeout. 8 hour total delay,2024-01-17 10:30:00
+69,United,neutral,@United can I use miles for seat upgrades?,2024-01-17 11:00:00
+70,United,negative,@United customer service blamed ME for their mistake. Unreal,2024-01-17 11:30:00
+71,United,positive,@United new direct route to Paris is amazing! Booked immediately,2024-01-17 12:00:00
+72,United,negative,@United $35 for a checked bag is ridiculous. Used to be free,2024-01-17 12:30:00
+73,United,negative,@United flight diverted and no help getting to final destination,2024-01-17 13:00:00
+74,United,positive,@United your app is so much better than other airlines! Easy to use,2024-01-17 13:30:00
+75,United,neutral,@United what documents do I need for domestic travel?,2024-01-17 14:00:00
+76,United,negative,@United boarding pass wouldn't scan. Staff was rude about it,2024-01-17 14:30:00
+77,United,positive,@United got upgraded for free! Made my honeymoon extra special ❤️,2024-01-17 15:00:00
+78,United,negative,@United cancelled flight and only offered credit not refund,2024-01-17 15:30:00
+79,United,neutral,@United what time does sky club open?,2024-01-17 16:00:00
+80,United,negative,@United your basic economy restrictions are confusing and frustrating,2024-01-17 16:30:00
+81,United,positive,@United crew helped calm nervous flyer. So professional and caring!,2024-01-17 17:00:00
+82,United,negative,@United seatmate reclined into my lap entire flight. No help from crew,2024-01-17 17:30:00
+83,United,negative,@United AGAIN with the delays. Do you even have working planes?,2024-01-17 18:00:00
+84,United,positive,@United love the free snacks upgrade! Biscoff cookies are the best,2024-01-17 18:30:00
+85,United,neutral,@United can I bring a stroller through security?,2024-01-17 19:00:00
+86,United,negative,@United why is wifi so expensive AND slow?,2024-01-17 19:30:00
+87,United,positive,@United fantastic experience from booking to landing. 10/10!,2024-01-17 20:00:00
+88,United,negative,@United gate agent was power tripping. Worst attitude ever,2024-01-17 20:30:00
+89,United,neutral,@United how do I request special assistance?,2024-01-17 21:00:00
+90,United,negative,@United middle seat AND delayed flight. Could this day get worse?,2024-01-17 21:30:00
+91,United,positive,@United your in-flight entertainment selection is excellent! Lots of new movies,2024-01-18 07:00:00
+92,United,negative,@United 4 hour delay no food vouchers no apology NOTHING,2024-01-18 07:30:00
+93,United,negative,@United seat pocket was FULL of someone else's garbage. Disgusting,2024-01-18 08:00:00
+94,United,positive,@United thank you for waiving change fee when my plans changed!,2024-01-18 08:30:00
+95,United,neutral,@United where can I find my confirmation number?,2024-01-18 09:00:00
+96,United,negative,@United charged resort fee that wasn't disclosed. Hidden fees!,2024-01-18 09:30:00
+97,United,positive,@United best transatlantic business class! Worth every penny,2024-01-18 10:00:00
+98,United,negative,@United flight cancelled day of. No alternatives offered,2024-01-18 10:30:00
+99,United,neutral,@United do you price match other airlines?,2024-01-18 11:00:00
+100,United,negative,@United lost luggage and damaged laptop inside. Want compensation NOW,2024-01-18 11:30:00
+

@@ -1,0 +1,72 @@
+tweet_id,airline_sentiment,airline_sentiment_confidence,negativereason,negativereason_confidence,airline,name,text,tweet_created,tweet_location
+1,negative,1.0,Bad Flight,0.703,United,cairdin,@united sad to see you removing PQDs from your program. Loyal customers hurt most.,2015-02-24 11:35:52 -0800,
+2,negative,1.0,Late Flight,1.0,United,jaborka,@United after spending hours on phone was told compensation would be sent via email. I received nothing. Help??,2015-02-24 11:15:59 -0800,
+3,negative,1.0,Late Flight,0.659,United,aboraboraborab,@united if i teleported to a]]ywhere it would be away from this delayed flight,2015-02-24 11:15:48 -0800,Dallas
+4,negative,1.0,Customer Service Issue,0.674,United,jsjmurphy,@United Thank you but it was so long ago you can't find the details. If we'd known you'd fix it we would have called earlier. Still upset.,2015-02-24 11:14:16 -0800,
+5,negative,1.0,Late Flight,0.671,United,gracekrage,@united still waiting at PHL to take off 1 hr 49 min late. Now running out of gas need to refuel. #fixit,2015-02-24 11:12:54 -0800,PA
+6,positive,1.0,,0.0,United,itsrfrancis,@united The main flight was good the connection issue not so much,2015-02-24 11:11:43 -0800,Los Angeles
+7,negative,1.0,Customer Service Issue,1.0,United,booksandyou,@united @AmericanAir it's one thing to have a two hr delay but then to lose our luggage on top of that? awful,2015-02-24 11:10:40 -0800,
+8,negative,1.0,Lost Luggage,1.0,United,haborka,@United I'm still waiting for my checked bag which didn't make it on to my new flight. Thanks a bunch.,2015-02-24 11:10:36 -0800,San Diego
+9,positive,0.349,,0.0,United,ross_hollands,@united nice thank you!,2015-02-24 11:08:28 -0800,New York
+10,negative,1.0,Customer Service Issue,1.0,United,Jenzieeee,@united tried to call 4 times and kept getting hung up on. I need my receipts!!!!!,2015-02-24 11:07:55 -0800,Virginia
+11,neutral,1.0,,0.0,Southwest,Maura_Robb,@SouthwestAir any announcement about more Hawaii flights now that you have Long Beach?,2015-02-24 11:15:36 -0800,
+12,positive,1.0,,0.0,Southwest,DownWithTyranny,@SouthwestAir Perfect. Thanks.,2015-02-24 11:07:33 -0800,Los Angeles
+13,negative,0.686,Late Flight,0.686,Southwest,erinokeefe,@SouthwestAir sitting in a crowded terminal waiting for an update. Cant get through to Customer service after hold of over 30 min #delayed,2015-02-24 11:06:09 -0800,New York
+14,negative,1.0,Customer Service Issue,1.0,Southwest,jerv000,@SouthwestAir called customer service to change my flight. Very rude. No help. Hung up on twice. Great customer service. #fail,2015-02-24 11:05:18 -0800,
+15,neutral,1.0,,0.0,Southwest,neverquit,@SouthwestAir I searched for 3 days and just now found a great round trip fare for April. Thanks!,2015-02-24 11:04:29 -0800,
+16,negative,1.0,Cancelled Flight,1.0,Delta,BostonSportsBSJ,@delta cancellation continues for a third week. DFW-ATL-PNS cancelled.,2015-02-24 11:15:45 -0800,Dallas
+17,positive,1.0,,0.0,Delta,CoachMarkArt,@Delta thanks for the Friday shoutout!,2015-02-24 11:14:23 -0800,Atlanta
+18,negative,1.0,Late Flight,1.0,Delta,Tinaomg,@delta Flight Delayed Flight delayed late for flight etc etc...what's going on??,2015-02-24 11:13:09 -0800,NYC
+19,neutral,0.688,,0.0,Delta,justducky,@Delta You sure do not making finding seats on your frequent flyer any easier!,2015-02-24 11:10:37 -0800,
+20,negative,1.0,Customer Service Issue,0.695,Delta,Jewls93,@delta @AngiesList @united @AmericanAir I think you all could learn some customer service from @VirginAmerica!,2015-02-24 11:09:32 -0800,
+21,negative,1.0,Late Flight,1.0,American,JohnMcCloy,@AmericanAir Left a voicemail for customer relations 10 days ago and never got a response. Called back today and on hold for 50 min so far.,2015-02-24 11:15:54 -0800,
+22,positive,1.0,,0.0,American,Pookiedoo71,@AmericanAir thx for great service today! Early departure arrived early to DFW! Made my connection!,2015-02-24 11:15:35 -0800,Texas
+23,negative,1.0,Flight Booking Problems,0.672,American,amorris1973,@AmericanAir the online booking experience was horrible. Call center was no better. Spent over 2 hours on the phone and still nothing.,2015-02-24 11:14:35 -0800,Charlotte
+24,neutral,1.0,,0.0,American,RP_Fam,@AmericanAir Our flight has been moved to earlier time. What happens with assigned seats-do they transfer over?,2015-02-24 11:13:31 -0800,
+25,negative,1.0,Lost Luggage,1.0,American,SunKissedSandy,@AmericanAir still waiting for lost luggage from 2 days ago. No one knows where it is. This is unacceptable!,2015-02-24 11:12:45 -0800,Miami
+26,positive,1.0,,0.0,Delta,SoulMusic_Fan,@delta Thank you for upgrading me on my birthday flight!,2015-02-24 11:08:23 -0800,Chicago
+27,negative,1.0,Bad Flight,0.835,Delta,PamGordon_MD,@delta Really disappointed in seating on your new planes - can barely fit.,2015-02-24 11:07:15 -0800,Baltimore
+28,negative,1.0,Flight Attendant Complaints,1.0,United,SportsNut987,@united flight attendant was INCREDIBLY rude when I asked for help with my bag. Never flying United again.,2015-02-24 11:06:33 -0800,Denver
+29,neutral,0.654,,0.0,United,TechGuru_Rob,@united what is status of flight 1245?,2015-02-24 11:05:22 -0800,Seattle
+30,positive,0.682,,0.0,Southwest,MrsPartyPlanner,@SouthwestAir Love that checked bags are free! Best policy ever!,2015-02-24 11:04:18 -0800,Austin
+31,negative,1.0,Late Flight,1.0,Southwest,ChicagoFoodLove,@SouthwestAir 3rd delay today. This is ridiculous. Will miss my connecting flight!,2015-02-24 11:03:45 -0800,Chicago
+32,negative,1.0,Customer Service Issue,0.721,American,NYCTraveler42,@AmericanAir Your app crashed AGAIN. Can't check in for my flight!,2015-02-24 11:02:38 -0800,New York
+33,positive,1.0,,0.0,American,BusinessFlyer99,@AmericanAir First class was excellent on my LAX-JFK flight. Thank you!,2015-02-24 11:01:15 -0800,Los Angeles
+34,negative,1.0,Cancelled Flight,0.689,Delta,FamilyMan_Dave,@delta Cancelled AGAIN?! We have 4 kids waiting to get home!,2015-02-24 11:00:23 -0800,Atlanta
+35,neutral,1.0,,0.0,Delta,JetSetterJen,@delta How do I add TSA PreCheck to my existing reservation?,2015-02-24 10:59:18 -0800,San Francisco
+36,negative,1.0,Bad Flight,1.0,United,FrequentFlyer_M,@united WiFi didn't work entire 5 hour flight. Want my $20 back!,2015-02-24 10:58:45 -0800,Phoenix
+37,positive,0.756,,0.0,United,HappyTraveler88,@united Smooth landing in bad weather. Pilots deserve a raise!,2015-02-24 10:57:33 -0800,Minneapolis
+38,negative,1.0,Lost Luggage,1.0,Southwest,FrustratedFlyer,@SouthwestAir THIRD time this year you've lost my bag. Unacceptable!,2015-02-24 10:56:22 -0800,Las Vegas
+39,neutral,1.0,,0.0,Southwest,CuriousTraveler,@SouthwestAir Can I bring my guitar as carry-on?,2015-02-24 10:55:15 -0800,Nashville
+40,negative,1.0,Customer Service Issue,1.0,American,AngryCustomer01,@AmericanAir On hold for 2 HOURS. Still waiting. This is TERRIBLE service!,2015-02-24 10:54:08 -0800,Boston
+41,positive,1.0,,0.0,Delta,SkyMilesLover,@delta Just hit Diamond status! The perks are amazing. Thank you!,2015-02-24 10:53:02 -0800,Detroit
+42,negative,1.0,Late Flight,0.743,Delta,LateAgain_John,@delta ANOTHER delay. 4th one this week. Do you even have working planes?,2015-02-24 10:52:15 -0800,Cleveland
+43,negative,1.0,Flight Booking Problems,1.0,United,OverchargedMike,@united Charged twice for same ticket. Want refund NOW!,2015-02-24 10:51:33 -0800,Houston
+44,neutral,0.611,,0.0,United,QuestionAsker,@united What documents needed for international travel?,2015-02-24 10:50:28 -0800,Portland
+45,positive,1.0,,0.0,Southwest,FamilyFlyer_Mom,@SouthwestAir Best airline for families! Free bags AND snacks. Kids loved it!,2015-02-24 10:49:15 -0800,Orlando
+46,negative,1.0,Customer Service Issue,0.682,Southwest,DisappointedDan,@SouthwestAir Website crashed during booking. Lost my fare!,2015-02-24 10:48:08 -0800,Tampa
+47,negative,1.0,Bad Flight,1.0,American,NoLegroomAmy,@AmericanAir Economy seats are TORTURE. No legroom at all!,2015-02-24 10:47:02 -0800,Philadelphia
+48,positive,0.892,,0.0,American,HelpfulCrew_Fan,@AmericanAir Crew went above and beyond for elderly passenger. So impressed!,2015-02-24 10:45:55 -0800,Dallas
+49,negative,1.0,Cancelled Flight,1.0,Delta,StrandedSarah,@delta Cancelled with NO explanation. Now I'm stranded at the airport!,2015-02-24 10:44:48 -0800,Salt Lake City
+50,neutral,1.0,,0.0,Delta,SeatChanger,@delta Can I change my seat after booking?,2015-02-24 10:43:42 -0800,Portland
+51,negative,1.0,Late Flight,1.0,United,DelayedAgain_PJ,@united 6 hour delay. No food voucher. No hotel. Sleeping in airport!,2015-02-24 10:42:35 -0800,Newark
+52,positive,1.0,,0.0,United,LoyaltyLover,@united MileagePlus is the best loyalty program! Free trip to Hawaii!,2015-02-24 10:41:28 -0800,Hawaii
+53,negative,1.0,Lost Luggage,0.897,Southwest,LostBag_Maria,@SouthwestAir Bag arrived damaged. Zipper completely broken!,2015-02-24 10:40:22 -0800,Phoenix
+54,neutral,0.543,,0.0,Southwest,EarlybirdAsker,@SouthwestAir How early should I arrive for domestic flights?,2015-02-24 10:39:15 -0800,San Diego
+55,positive,1.0,,0.0,American,UpgradeSurprise,@AmericanAir Got upgraded for free! Made my honeymoon extra special!,2015-02-24 10:38:08 -0800,Caribbean
+56,negative,1.0,Customer Service Issue,1.0,American,RefundWaiter,@AmericanAir Still waiting for refund from 3 months ago!,2015-02-24 10:37:02 -0800,DC
+57,negative,1.0,Bad Flight,0.768,Delta,BrokenSeat_Guy,@delta Seat was broken. Couldn't recline. NO compensation offered!,2015-02-24 10:35:55 -0800,Minneapolis
+58,positive,1.0,,0.0,Delta,SkyClub_Fan,@delta New Sky Club in Atlanta is AMAZING! Great food and drinks!,2015-02-24 10:34:48 -0800,Atlanta
+59,negative,1.0,Flight Attendant Complaints,0.654,United,RudeService_Tom,@united Flight attendant spilled coffee on me. Just said oops. Really?!,2015-02-24 10:33:42 -0800,Chicago
+60,neutral,1.0,,0.0,United,MealQuestion,@united Do you offer vegetarian meals on transatlantic flights?,2015-02-24 10:32:35 -0800,London
+61,negative,1.0,Late Flight,1.0,Southwest,MissedConnection,@SouthwestAir Missed my connection because of YOUR delay!,2015-02-24 10:31:28 -0800,Denver
+62,positive,0.789,,0.0,Southwest,OrganizedBoarding,@SouthwestAir Love the new boarding process! So much faster and organized!,2015-02-24 10:30:22 -0800,Kansas City
+63,negative,1.0,Customer Service Issue,1.0,American,HangupVictim,@AmericanAir Customer service HUNG UP on me after 45 min hold!,2015-02-24 10:29:15 -0800,NYC
+64,positive,1.0,,0.0,American,EarlyArrival_J,@AmericanAir Early arrival! Smooth flight! Thank you crew!,2015-02-24 10:28:08 -0800,Miami
+65,negative,1.0,Cancelled Flight,0.811,Delta,NoExplanation_K,@delta Cancelled flight. No alternatives offered. TERRIBLE!,2015-02-24 10:27:02 -0800,Detroit
+66,neutral,0.667,,0.0,Delta,UpgradeQuestion,@delta How do I use miles to upgrade at the gate?,2015-02-24 10:25:55 -0800,Seattle
+67,negative,1.0,Bad Flight,1.0,United,ACBroken_Amy,@united AC broken. Everyone sweating. 4 hour flight was MISERABLE!,2015-02-24 10:24:48 -0800,Phoenix
+68,positive,1.0,,0.0,United,BirthdaySurprise,@united Thank you for the birthday surprise! Best airline ever!,2015-02-24 10:23:42 -0800,Denver
+69,negative,1.0,Flight Booking Problems,1.0,Southwest,HiddenFees_Mad,@SouthwestAir Hidden fees for everything now! Not the Southwest I remember!,2015-02-24 10:22:35 -0800,Dallas
+70,neutral,1.0,,0.0,Southwest,PolicyChecker,@SouthwestAir What's your pet policy for cabin travel?,2015-02-24 10:21:28 -0800,Portland
+

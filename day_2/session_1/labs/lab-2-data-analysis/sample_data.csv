@@ -1,0 +1,42 @@
+customer_id,age,gender,income,tenure_months,contract_type,monthly_charges,total_charges,num_support_tickets,satisfaction_score,churn
+C001,34,Male,65000,24,Month-to-Month,75.50,1812.00,2,4,No
+C002,45,Female,82000,48,Two Year,89.00,4272.00,1,5,No
+C003,28,Male,45000,6,Month-to-Month,55.00,330.00,5,2,Yes
+C004,52,Female,95000,36,One Year,105.00,3780.00,0,5,No
+C005,38,Male,58000,12,Month-to-Month,68.00,816.00,3,3,Yes
+C006,41,Female,72000,30,One Year,82.50,2475.00,1,4,No
+C007,29,Male,48000,3,Month-to-Month,45.00,135.00,4,2,Yes
+C008,55,Female,110000,60,Two Year,125.00,7500.00,0,5,No
+C009,33,Male,62000,18,Month-to-Month,72.00,1296.00,2,3,No
+C010,47,Female,88000,42,Two Year,95.00,3990.00,1,4,No
+C011,26,Male,42000,4,Month-to-Month,50.00,200.00,6,1,Yes
+C012,49,Female,78000,36,One Year,88.00,3168.00,1,4,No
+C013,35,Male,67000,24,Month-to-Month,78.00,1872.00,2,3,No
+C014,58,Female,105000,54,Two Year,115.00,6210.00,0,5,No
+C015,31,Male,52000,8,Month-to-Month,62.00,496.00,4,2,Yes
+C016,44,Female,85000,48,Two Year,92.00,4416.00,1,5,No
+C017,27,Male,44000,5,Month-to-Month,48.00,240.00,5,2,Yes
+C018,51,Female,92000,42,One Year,98.00,4116.00,0,4,No
+C019,36,Male,64000,20,Month-to-Month,74.00,1480.00,3,3,No
+C020,42,Female,76000,36,One Year,85.00,3060.00,1,4,No
+C021,24,Male,38000,2,Month-to-Month,42.00,84.00,7,1,Yes
+C022,48,Female,89000,48,Two Year,96.00,4608.00,1,5,No
+C023,32,Male,56000,14,Month-to-Month,65.00,910.00,3,3,Yes
+C024,54,Female,98000,54,Two Year,108.00,5832.00,0,5,No
+C025,39,Male,68000,28,One Year,80.00,2240.00,2,4,No
+C026,46,Female,84000,40,Two Year,90.00,3600.00,1,4,No
+C027,30,Male,50000,10,Month-to-Month,58.00,580.00,4,2,Yes
+C028,53,Female,100000,52,Two Year,112.00,5824.00,0,5,No
+C029,37,Male,66000,22,Month-to-Month,76.00,1672.00,2,3,No
+C030,43,Female,80000,38,One Year,87.00,3306.00,1,4,No
+C031,25,Male,40000,3,Month-to-Month,44.00,132.00,6,1,Yes
+C032,50,Female,94000,50,Two Year,102.00,5100.00,0,5,No
+C033,34,Male,60000,16,Month-to-Month,70.00,1120.00,3,3,No
+C034,56,Female,108000,58,Two Year,120.00,6960.00,0,5,No
+C035,40,Male,70000,32,One Year,83.00,2656.00,2,4,No
+C036,28,Female,46000,6,Month-to-Month,52.00,312.00,5,2,Yes
+C037,45,Male,86000,44,Two Year,94.00,4136.00,1,4,No
+C038,33,Female,58000,18,Month-to-Month,68.00,1224.00,3,3,No
+C039,57,Male,112000,60,Two Year,128.00,7680.00,0,5,No
+C040,38,Female,72000,26,One Year,81.00,2106.00,2,4,No
+

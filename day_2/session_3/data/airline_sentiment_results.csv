@@ -1,0 +1,62 @@
+tweet_id,airline,sentiment,confidence,text,negativereason,tweet_created
+1,Delta,negative,0.85,@Delta worst flight ever delayed 3 hours,Late Flight,2024-01-15 08:30
+2,United,negative,0.92,@united lost my bag AGAIN this is ridiculous,Lost Luggage,2024-01-15 08:45
+3,American,positive,0.78,@AmericanAir amazing crew thank you!,,2024-01-15 09:00
+4,Southwest,neutral,0.65,@SouthwestAir what time does check-in open,,2024-01-15 09:15
+5,Delta,negative,0.88,@Delta customer service is terrible been on hold 2 hours,Customer Service Issue,2024-01-15 09:30
+6,United,negative,0.95,@united cancelled my flight no explanation,Cancelled Flight,2024-01-15 09:45
+7,American,negative,0.82,@AmericanAir the wifi on this flight doesnt work,Bad Flight,2024-01-15 10:00
+8,Southwest,positive,0.88,@SouthwestAir love the free bags policy best airline,,2024-01-15 10:15
+9,Delta,positive,0.91,@Delta thank you for the upgrade made my day,,2024-01-15 10:30
+10,United,negative,0.87,@united flight attendant was incredibly rude,Flight Attendant Complaints,2024-01-15 10:45
+11,American,neutral,0.58,@AmericanAir do you have vegetarian meals,,2024-01-15 11:00
+12,Southwest,negative,0.79,@SouthwestAir delayed AGAIN 4th time this month,Late Flight,2024-01-15 11:15
+13,Delta,negative,0.93,@Delta overbooked flight and bumped me ruined vacation,Flight Booking Problems,2024-01-15 11:30
+14,United,negative,0.96,@united WORST airline ever will never fly again,Customer Service Issue,2024-01-15 11:45
+15,American,positive,0.85,@AmericanAir smooth flight early arrival thank you,,2024-01-15 12:00
+16,Southwest,neutral,0.62,@SouthwestAir can I change my seat after booking,,2024-01-15 12:15
+17,Delta,negative,0.84,@Delta seat was broken couldnt recline no compensation,Bad Flight,2024-01-15 12:30
+18,United,negative,0.89,@united charged me twice for same ticket want refund,Flight Booking Problems,2024-01-15 12:45
+19,American,negative,0.76,@AmericanAir no legroom economy is torture,Bad Flight,2024-01-15 13:00
+20,Southwest,positive,0.82,@SouthwestAir crew was so helpful with my kids,,2024-01-15 13:15
+21,Delta,positive,0.87,@Delta new sky club in Atlanta is amazing,,2024-01-15 13:30
+22,United,negative,0.91,@united 6 hour delay no hotel voucher sleeping in airport,Late Flight,2024-01-15 13:45
+23,American,negative,0.83,@AmericanAir food was cold and stale disappointing,Bad Flight,2024-01-15 14:00
+24,Southwest,neutral,0.55,@SouthwestAir what documents for domestic travel,,2024-01-15 14:15
+25,Delta,negative,0.86,@Delta app crashed lost my boarding pass chaos,Customer Service Issue,2024-01-15 14:30
+26,United,negative,0.94,@united baggage handlers damaged my luggage,Lost Luggage,2024-01-15 14:45
+27,American,positive,0.89,@AmericanAir best first class experience ever,,2024-01-15 15:00
+28,Southwest,negative,0.81,@SouthwestAir website down when trying to check in,Customer Service Issue,2024-01-15 15:15
+29,Delta,positive,0.84,@Delta pilot gave us tour of grand canyon from air,,2024-01-15 15:30
+30,United,negative,0.88,@united missed connection because of YOUR delay,Late Flight,2024-01-15 15:45
+31,American,neutral,0.60,@AmericanAir how early should I arrive international,,2024-01-15 16:00
+32,Southwest,positive,0.86,@SouthwestAir love that boarding is so organized,,2024-01-15 16:15
+33,Delta,negative,0.90,@Delta refund taking 3 months still waiting,Customer Service Issue,2024-01-15 16:30
+34,United,negative,0.97,@united TERRIBLE just TERRIBLE never again,Customer Service Issue,2024-01-15 16:45
+35,American,negative,0.77,@AmericanAir gate changed 4 times had to run,Bad Flight,2024-01-15 17:00
+36,Southwest,neutral,0.58,@SouthwestAir can I bring guitar as carry on,,2024-01-15 17:15
+37,Delta,positive,0.92,@Delta crew went above and beyond so kind,,2024-01-15 17:30
+38,United,negative,0.85,@united entertainment system broken 10 hour flight,Bad Flight,2024-01-15 17:45
+39,American,positive,0.80,@AmericanAir thank you for rebooking quickly,,2024-01-15 18:00
+40,Southwest,negative,0.83,@SouthwestAir hour delay crew still on way,Late Flight,2024-01-15 18:15
+41,Delta,negative,0.87,@Delta AC broken everyone sweating miserable,Bad Flight,2024-01-15 18:30
+42,United,negative,0.93,@united your prices are highway robbery,Flight Booking Problems,2024-01-15 18:45
+43,American,neutral,0.63,@AmericanAir what is included in comfort seating,,2024-01-15 19:00
+44,Southwest,positive,0.90,@SouthwestAir best airline for families kids loved it,,2024-01-15 19:15
+45,Delta,negative,0.89,@Delta wheelchair assistance never showed up,Customer Service Issue,2024-01-15 19:30
+46,United,negative,0.86,@united customer service just hangs up after 30 min,Customer Service Issue,2024-01-15 19:45
+47,American,positive,0.83,@AmericanAir love the new boarding process,,2024-01-15 20:00
+48,Southwest,negative,0.78,@SouthwestAir cramped seating getting worse,Bad Flight,2024-01-15 20:15
+49,Delta,positive,0.88,@Delta SkyMiles program is the best,,2024-01-15 20:30
+50,United,negative,0.95,@united mechanical delay then crew timeout 8 hours,Late Flight,2024-01-15 20:45
+51,Delta,negative,0.84,@Delta premium economy not worth extra same tiny seat,Bad Flight,2024-01-16 08:00
+52,United,negative,0.91,@united flight diverted no help getting to destination,Bad Flight,2024-01-16 08:15
+53,American,negative,0.80,@AmericanAir boarding pass wouldnt scan staff rude,Customer Service Issue,2024-01-16 08:30
+54,Southwest,positive,0.85,@SouthwestAir got upgraded for free honeymoon special,,2024-01-16 08:45
+55,Delta,negative,0.86,@Delta basic economy restrictions confusing,Flight Booking Problems,2024-01-16 09:00
+56,United,negative,0.92,@united seatmate reclined into my lap no help,Flight Attendant Complaints,2024-01-16 09:15
+57,American,positive,0.87,@AmericanAir crew helped calm nervous flyer so caring,,2024-01-16 09:30
+58,Southwest,neutral,0.59,@SouthwestAir how do I request special assistance,,2024-01-16 09:45
+59,Delta,positive,0.89,@Delta love the free snacks upgrade biscoff cookies,,2024-01-16 10:00
+60,United,negative,0.88,@united why is wifi so expensive AND slow,Bad Flight,2024-01-16 10:15
+
